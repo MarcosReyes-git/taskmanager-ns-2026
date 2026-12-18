@@ -1,0 +1,12 @@
+// Import common styles
+@import 'app-common';
+
+// Place any CSS rules you want to apply only on Android here
+.tasks-platform-button {
+    background-color: #2563eb;
+    color: white;
+    border-radius: 8;
+    font-size: 16;
+    font-weight: bold;
+    margin: 12;
+}

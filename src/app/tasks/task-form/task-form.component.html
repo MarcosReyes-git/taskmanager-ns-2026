@@ -1,0 +1,24 @@
+
+<ActionBar title="Nueva tarea">
+    <NavigationButton
+        text="Volver"
+        android.systemIcon="ic_menu_back"
+        (tap)="goBack()">
+    </NavigationButton>
+</ActionBar>
+
+<StackLayout padding="20">
+
+    <Label text="Nombre de la tarea"></Label>
+
+    <TextField
+        hint="Escribe una tarea"
+        [(ngModel)]="taskTitle">
+    </TextField>
+
+    <Button
+        text="Guardar tarea"
+        (tap)="saveTask()">
+    </Button>
+
+</StackLayout>

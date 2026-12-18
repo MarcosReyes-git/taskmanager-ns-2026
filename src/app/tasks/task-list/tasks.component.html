@@ -1,0 +1,38 @@
+
+<ActionBar title="Mis tareas"></ActionBar>
+
+<StackLayout class="page">
+
+    <Label text="Mi lista de tareas"
+           class="task-title">
+    </Label>
+
+    <Label [text]="platformMessage"
+           color="#16865D"
+           fontSize="12"
+           textAlignment="center">
+    </Label>
+
+    <Image src="res://task_custom_icon"
+           width="32"
+           height="32"
+           stretch="aspectFit">
+    </Image>
+
+    <Button text="+ Agregar tarea"
+            class="tasks-platform-button"
+            (tap)="openForm()">
+    </Button>
+
+    <StackLayout *ngFor="let task of tasks"
+                 orientation="horizontal"
+                 padding="10">
+
+        <Label [text]="task.title"
+               [class]="task.completed ? 'task-completed' : ''"
+               verticalAlignment="center">
+        </Label>
+
+    </StackLayout>
+
+</StackLayout>

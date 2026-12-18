@@ -1,0 +1,12 @@
+// Import common styles
+@import 'app-common';
+
+// Place any CSS rules you want to apply only on iOS here
+.tasks-platform-button {
+    background-color: #16865d;
+    color: white;
+    border-radius: 14;
+    font-size: 17;
+    font-weight: bold;
+    margin: 16;
+}

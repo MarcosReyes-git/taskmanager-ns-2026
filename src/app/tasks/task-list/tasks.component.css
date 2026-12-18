@@ -1,0 +1,11 @@
+
+.task-title {
+    font-size: 18;
+    font-weight: bold;
+    margin: 10;
+}
+
+.task-completed {
+    color: green;
+    text-decoration: line-through;
+}
