@@ -1,0 +1,14 @@
+
+<resources xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <style name="LaunchScreenTheme" parent="LaunchScreenThemeBase">
+
+        <item name="android:windowSplashScreenBackground">#101827</item>
+
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/techstore_splash_icon</item>
+
+        <item name="android:windowSplashScreenBrandingImage">@drawable/logo</item>
+
+    </style>
+
+</resources>

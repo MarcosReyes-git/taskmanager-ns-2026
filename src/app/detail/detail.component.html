@@ -1,0 +1,56 @@
+
+<ActionBar title="Detalles del producto" class="action-bar">
+</ActionBar>
+
+<GridLayout rows="*">
+  <ScrollView row="0">
+    <StackLayout class="p-4">
+
+      <Label
+        [text]="product?.icon || '📦'"
+        fontSize="90"
+        textAlignment="center"
+        class="m-4"
+      ></Label>
+
+      <Label
+        [text]="product?.name || 'Producto no encontrado'"
+        fontSize="25"
+        fontWeight="bold"
+        textAlignment="center"
+        class="m-b-3"
+      ></Label>
+
+      <Label
+        [text]="product?.category || ''"
+        fontSize="16"
+        textAlignment="center"
+        color="#64748b"
+        class="m-b-4"
+      ></Label>
+
+      <Label
+        [text]="product ? '$' + product.price + ' MXN' : ''"
+        fontSize="24"
+        fontWeight="bold"
+        color="#2563eb"
+        textAlignment="center"
+        class="m-b-4"
+      ></Label>
+
+      <Label
+        text="Descripción"
+        fontSize="18"
+        fontWeight="bold"
+        class="m-b-2"
+      ></Label>
+
+      <Label
+        [text]="product?.description || ''"
+        fontSize="15"
+        textWrap="true"
+      ></Label>
+
+    </StackLayout>
+  </ScrollView>
+</GridLayout>

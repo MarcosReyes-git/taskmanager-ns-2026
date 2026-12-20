@@ -17,6 +17,11 @@ const routes: Routes = [
     loadChildren: () => import('~/app/search/search.module').then((m) => m.SearchModule),
   },
   {
+  path: 'detail',
+  loadChildren: () =>
+    import('~/app/detail/detail.module').then((m) => m.DetailModule),
+  },
+  {
     path: 'featured',
     loadChildren: () => import('~/app/featured/featured.module').then((m) => m.FeaturedModule),
   },

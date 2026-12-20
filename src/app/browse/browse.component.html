@@ -1,13 +1,106 @@
+
 <ActionBar class="action-bar">
   <NavigationButton visibility="hidden"></NavigationButton>
-  <GridLayout columns="50, *">
-    <Label class="action-bar-title" text="Browse" colSpan="2"></Label>
 
-    <Label class="fas" text="&#xf0c9;" (tap)="onDrawerButtonTap()"></Label>
+  <GridLayout columns="50, *">
+    <Label
+      class="fas"
+      text="&#xf0c9;"
+      (tap)="onDrawerButtonTap()"
+    ></Label>
+
+    <Label
+      class="action-bar-title"
+      text="TechStore"
+      col="1"
+    ></Label>
   </GridLayout>
 </ActionBar>
 
-<GridLayout class="page__content">
-  <Label class="page__content-icon far" text="&#xf1ea;"></Label>
-  <Label class="page__content-placeholder" text="<!-- Page content goes here -->"></Label>
+<GridLayout rows="auto, *" class="page__content">
+  <StackLayout row="0" class="p-4">
+    <Label
+      text="Nuestro catálogo"
+      class="h2 font-weight-bold"
+    ></Label>
+
+    <Label
+      [text]="products.length + ' productos disponibles'"
+      class="text-muted"
+    ></Label>
+  </StackLayout>
+
+  <PullToRefresh
+    row="1"
+    (refresh)="refreshList($event)"
+    indicatorColor="#2563eb"
+  >
+    <ListView
+      [items]="products"
+      separatorColor="#eeeeee"
+    >
+      <ng-template let-product="item">
+        <FlexboxLayout
+          flexDirection="row"
+          alignItems="center"
+          justifyContent="space-between"
+          class="p-3"
+        >
+
+          <!-- Icono del producto -->
+          <Label
+            [text]="product.icon"
+            fontSize="35"
+            width="55"
+            textAlignment="center"
+            (tap)="animateAndNavigate($event, product)"
+          ></Label>
+
+          <!-- Información del producto -->
+          <StackLayout
+            flexGrow="1"
+            class="ml-3"
+            (tap)="onProductTap(product)"
+          >
+            <Label
+              [text]="product.name"
+              class="font-weight-bold"
+              fontSize="16"
+            ></Label>
+
+            <Label
+              [text]="product.category"
+              class="text-muted"
+              fontSize="12"
+            ></Label>
+
+            <Label
+              [text]="'$' + product.price + ' MXN'"
+              fontSize="15"
+              color="#2563eb"
+            ></Label>
+          </StackLayout>
+
+          <!-- Corazón de favoritos -->
+          <Label
+            class="fas"
+            text="&#xf004;"
+            fontSize="23"
+            width="40"
+            textAlignment="center"
+            [color]="product.isFavorite ? '#e11d48' : '#94a3b8'"
+            (longPress)="onProductLongPress(product)"
+          ></Label>
+
+          <!-- Editar categoría -->
+          <Button
+            text="Editar"
+            (tap)="onCategoryTap(product)"
+            class="btn btn-primary"
+          ></Button>
+
+        </FlexboxLayout>
+      </ng-template>
+    </ListView>
+  </PullToRefresh>
 </GridLayout>

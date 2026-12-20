@@ -1,0 +1,58 @@
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="144"
+    android:viewportHeight="144">
+
+    <!-- Asa de la bolsa -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#082F85"
+        android:strokeWidth="15"
+        android:strokeLineCap="round"
+        android:pathData="M48,47 V37 C48,21 58,13 72,13 C86,13 96,21 96,37 V47"/>
+
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#16A4FF"
+        android:strokeWidth="9"
+        android:strokeLineCap="round"
+        android:pathData="M48,47 V37 C48,21 58,13 72,13 C86,13 96,21 96,37 V47"/>
+
+    <!-- Cuerpo de la bolsa -->
+    <path
+        android:fillColor="#1045B8"
+        android:pathData="M34,43 L49,40 L44,105 L35,106 C29,106 26,101 28,95 Z"/>
+
+    <path
+        android:fillColor="#1263F5"
+        android:pathData="M40,38 H104 C108,38 111,41 112,46 L119,96 C120,103 115,108 108,108 H36 C29,108 24,103 25,96 L32,46 C33,41 36,38 40,38 Z"/>
+
+    <!-- Brillo superior -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#27CBFF"
+        android:strokeWidth="2"
+        android:pathData="M38,43 H106"/>
+
+    <!-- Circuitos tecnológicos -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M47,75 H60 L72,63 V56 M47,91 H59 L86,65 M79,93 V78 L101,57 M68,92 L68,82 L88,82"/>
+
+    <!-- Nodos de los circuitos -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,71 m-5,0 a5,5 0,1 0,10 0 a5,5 0,1 0,-10 0 M72,52 m-5,0 a5,5 0,1 0,10 0 a5,5 0,1 0,-10 0 M43,91 m-5,0 a5,5 0,1 0,10 0 a5,5 0,1 0,-10 0 M86,62 m-5,0 a5,5 0,1 0,10 0 a5,5 0,1 0,-10 0 M101,53 m-5,0 a5,5 0,1 0,10 0 a5,5 0,1 0,-10 0 M88,82 m-5,0 a5,5 0,1 0,10 0 a5,5 0,1 0,-10 0"/>
+
+    <!-- Centros azules de los nodos -->
+    <path
+        android:fillColor="#1263F5"
+        android:pathData="M42,71 m-2.5,0 a2.5,2.5 0,1 0,5 0 a2.5,2.5 0,1 0,-5 0 M72,52 m-2.5,0 a2.5,2.5 0,1 0,5 0 a2.5,2.5 0,1 0,-5 0 M43,91 m-2.5,0 a2.5,2.5 0,1 0,5 0 a2.5,2.5 0,1 0,-5 0 M86,62 m-2.5,0 a2.5,2.5 0,1 0,5 0 a2.5,2.5 0,1 0,-5 0 M101,53 m-2.5,0 a2.5,2.5 0,1 0,5 0 a2.5,2.5 0,1 0,-5 0 M88,82 m-2.5,0 a2.5,2.5 0,1 0,5 0 a2.5,2.5 0,1 0,-5 0"/>
+
+</vector>
